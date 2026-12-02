@@ -5,8 +5,8 @@ Summary:	Tool to handle rpmnew and rpmsave files
 License:	GPLv3
 Group:		System/Configuration
 Version:	1.1.12
-Release:	2
-URL:		https://wiki.github.com/xsuchy/rpmconf
+Release:	3
+URL:		https://github.com/xsuchy/rpmconf/wiki
 # source is created by:
 # git clone https://github.com/xsuchy/rpmconf.git
 # cd rpmconf; tito build --tgz
